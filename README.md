@@ -1,6 +1,6 @@
-#UNIDAD 1
+# UNIDAD 1
 
-##Fundamentos de Linux
+## Fundamentos de Linux
 
 * Introducción a Sistemas Operativos
 * Historia y Evolución de Linux
