@@ -15,15 +15,15 @@ Entre sus principales funciones están:
 * Definición de Shell:
 Es la interfaz que permite la comunicación entre el usuario y el kernel mediante una ventana de comandos.
 Entre sus principales funciones tenemos:
-- Permite configurar y controlar el sistema mediante comandos ejecutados en una ventana terminal.
-- Permite la creación de scripts para la ejecución automática de tareas.
-- Permite gestionar las variables del sistema como permisos de archivos y directorios.
+  - Permite configurar y controlar el sistema mediante comandos ejecutados en una ventana terminal.
+  - Permite la creación de scripts para la ejecución automática de tareas.
+  - Permite gestionar las variables del sistema como permisos de archivos y directorios.
 
 * Kernel vs Shell
 Entre las principales diferencias entre ambos componentes tenemos:
-- El Kernel interactua directamente con el hardware mientras que el shell interactua directamente con el usuario.
-- El Kernel funciona en segundo plano mientras que el shell funciona en primer plano esperando los comandos del usuario.
-- En un equipo, el Kernel es único mientras que puede haber varios shell.
+  - El Kernel interactua directamente con el hardware mientras que el shell interactua directamente con el usuario.
+  - El Kernel funciona en segundo plano mientras que el shell funciona en primer plano esperando los comandos del usuario.
+  - En un equipo, el Kernel es único mientras que puede haber varios shell.
 
 ### Historia y Evolución de Linux
 
