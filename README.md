@@ -7,10 +7,10 @@
 * Definiciòn de Kernel: 
 Es el compente central y fundamental de un sistema Linux. Es el principal encargado de intermediar entre el hardware y el software del computador o servidor.
 Entre sus principales funciones están:
-- Gestiona la asignación de la memoria RAM asignando y liberando el recurso según las aplicaciones.
-- Gestiona la asignración de la CPU decidiendo que programa lo usa y por cuanto tiempo.
-- Establece comunicación entre el hardware (disco de almacenamiento, periféricos de entrada y salida, entre otros) mediante controladores (Drivers).
-- Contralo los permisos para que los programas no puedan acceder al hardware sin autorización.
+  - Gestiona la asignación de la memoria RAM asignando y liberando el recurso según las aplicaciones.
+  - Gestiona la asignración de la CPU decidiendo que programa lo usa y por cuanto tiempo.
+  - Establece comunicación entre el hardware (disco de almacenamiento, periféricos de entrada y salida, entre otros) mediante controladores (Drivers).
+  - Contralo los permisos para que los programas no puedan acceder al hardware sin autorización.
 
 * Definición de Shell:
 Es la interfaz que permite la comunicación entre el usuario y el kernel mediante una ventana de comandos.
