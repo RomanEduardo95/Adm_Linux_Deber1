@@ -53,9 +53,13 @@ Existen 3 grandes familias que agrupan las principales distribuciones de Linux.
   - Kali Linux: Es utilizada para entornos de ciberseguridad y hacking ético.
   - Alpine Linux: Es utilizada para el despliegue de Docker y microservicios debido a que es extremandamente ligero.
 
- 
-
 ### Ventajas de Linux
  
+Entre las principales ventajas de Linux tenemos:
 
+* Open Source: No es necesario el pago de una licencia para su uso y cualquiera puede realizar o personalizar el código fuente.
+* Seguro: La gestión de usuarios facilita limitar los accesos y permisos. Ademas, se encuentra en constante revisión contra malware y virus por parte de la comunidad.
+* Bajo consumo de recursos: No exige recursos potentes para obtener un funcionamiento fluido y veloz.
+* Gestión de software: Mediante la gestión de paquetes permite la instalación, actualización y desintalación de programas mediante comandos sencillos.
+ 
 
