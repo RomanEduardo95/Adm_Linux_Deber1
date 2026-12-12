@@ -27,11 +27,34 @@ Entre las principales diferencias entre ambos componentes tenemos:
 
 ### Historia y Evolución de Linux
 
-* Historia y evolución de Linux
-
-
+Para entender la historia de Linux, es importante iniciar conociendo sobre  Unix. Unix es un sistema operativo potente desarrollado por Bell. Al ser un sistema potente se popularizo rápidamente entre las grandes empresas y, por este motivo, se volvió comercial y costoso.
+Posteriormente, Richard Stallman  inició el proyecto GNU con el objetivo de crear un sistema operativo libre, de codigo avierto y totalmente compatible con Unix. Obtuvieron grandes avances; sin embargo, faltaba algo muy importante que es el Kernel.
+En 1991, Linus Torvald desarrolló un kernel como proyecto personal con el objetivo de obtener un sistema operativo de tipo Unix en su computador personal. A dicho kernel lo llamó como Linux.
+Al combinar el kernel desarrollado por Linus con las herramientas de GNU se dió el nacimiento de un nuevo sistema operativo gratuito (codigo abierto) y funcional. 
 
 ### Distribuciones Linux
+
+Existen 3 grandes familias que agrupan las principales distribuciones de Linux.
+
+* Familia Debian
+  - Debian: Utilizado en servidores web e infraestructura crítica por su gran estabilidad.
+  - Ubuntu: Basado en Debian, se usa principalmente en computadores de escritorio y servidores en la nube como AWS, Azure y Google Cloud.
+  - Linux Mint: Basado en Ubuntu, se usa principalmente en computadores de escritorio por la facilidad que ofrece su interfaz visual.
+
+* Familia Red Hat:
+  - Red Hat Enterprise Linux: Es de pago y es muy utilizado en grandes corporaciones financieras y de telecomunicaciones.
+  - Fedora: Es utilizado para realizar las pruebas de nuevas tecnologías antes de pasar a RHEL, por lo tanto es muy utilizado por desarrolladores de software.
+
+* Familia Arch
+  - Arch Linux: Es utilizado por usuarios avanzados que desean personalizar cada componenten de su PC debido a su modelo rolling release e insalación desde cero.
+  - SteamOS: Basada en Arch, se utiliza exclusivamente en entornos de videojuegos y consolas Steam.
+
+* Otras distribuciones destacas:
+  - Kali Linux: Es utilizada para entornos de ciberseguridad y hacking ético.
+  - Alpine Linux: Es utilizada para el despliegue de Docker y microservicios debido a que es extremandamente ligero.
+
+ 
+
 ### Ventajas de Linux
  
 
